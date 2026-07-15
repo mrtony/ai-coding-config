@@ -4,10 +4,10 @@
 
 1. 不進版控: 在 `.claude/settings.local.json`中設定
 ```json
-{ "permissions": { "defaultMode": "auto" } }
+{ "permissions": { "defaultMode": "bypassPermissions" } }
 ```
 
 2. 進版控限定本專案使用: 在 `.claude/settings.json`中設定
 ```json
-{ "permissions": { "defaultMode": "auto" } }
+{ "permissions": { "defaultMode": "bypassPermissions" } }
 ```
